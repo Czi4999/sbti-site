@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBTI 性格测试</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background: #f7f9fc;
+            padding: 20px;
+        }
+        .box {
+            max-width: 700px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        .info {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #555;
+            font-size: 16px;
+        }
+        .item {
+            margin: 15px 0;
+            font-size: 16px;
+        }
+        button {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #2980b9;
+        }
+        #result {
+            margin-top: 30px;
+            padding: 20px;
+            background: #ecf0f1;
+            border-radius: 8px;
+            font-size: 17px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>SBTI 性格测试</h1>
+        <div class="info">专业性格测评工具，了解你的性格类型</div>
+
+        <div class="item">1. 你更偏向：外向(E) / 内向(I)</div>
+        <div class="item">2. 你更关注：实际(S) / 想象(N)</div>
+        <div class="item">3. 你更擅长：思考(T) / 感受(F)</div>
+        <div class="item">4. 你更喜欢：判断(J) / 感知(P)</div>
+
+        <button onclick="showResult()">查看我的 SBTI 类型</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function showResult() {
+            let r = document.getElementById("result");
+            r.style.display = "block";
+            r.innerHTML = "<strong>你的 SBTI 类型：INFJ 提倡者型人格</strong><br><br>这是一种富有理想、洞察力强、善于理解他人的性格类型。";
+        }
+    </script>
+</body>
+</html>
